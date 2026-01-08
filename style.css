@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    font-family: apple;
+}
+
+main{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    position: relative;
+}
+
+
+
+#deskscreen{
+   
+    width: 100%;
+    height: 92%;
+    background-image: url(https://i.pinimg.com/736x/e7/6b/e5/e76be5c3ce6ec6b6b76b7a0770aff148.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 20px 10px;
+color: whitesmoke;
+position: relative;
+
+
+   
+
+}
+.desk-icon{
+    display: flex;
+    align-items:start;
+align-content: flex-start;
+ flex-direction: column;
+    flex-wrap: wrap;
+}
+
+#deskscreen  img{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+.desk-icon span{
+    font-size: 13px;
+    margin-top: 6px;
+    text-align: center;
+}
+
+
+
+.taskbar{
+    width: 100%;
+    height: 65px;
+    background-color: rgb(59, 56, 56);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: relative;
+    z-index: 10;
+   
+}
+.taskicon{
+    display: flex;
+    align-items: center;
+    height: 44px;              
+    padding: 0 12px;
+    gap: 10px;
+    
+}
+.taskbar .taskicon img{
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+}
+
+.taskicon .winicon{
+    width: 40px;
+    height: auto;
+    position: relative;
+    z-index: 20;
+    pointer-events: auto;
+}
+ .winicon:active{
+    scale: 0.98;
+}
+
+.taskicon img:hover{
+    background-color: #5f5c5c95;
+    border-radius: 12px;
+}
+
+.taskicon img:nth-child(3){
+    width: 40px;
+    height: auto;
+}
+
+.taskicon input{
+    padding: 10px 30px;
+    border-radius: 50px;
+    border: 1px solid rgb(180, 179, 179);
+    background-color: #5e5a5a4e;
+    color: white;
+}
+.taskbar .logo{
+    font-size: 16px;
+    display: flex;
+    gap: 10px;
+}
+
+.taskbar .logo i{
+    color: white;
+}
+
+#heropopup{
+    width: 50%;
+    height: 90%;
+    background-color: rgb(42, 41, 41);
+    position: absolute;
+    top: 3vw;
+    left: 13vw;
+    border-radius: 12px;
+    display: none;
+    align-items: flex-start;
+    justify-content: center;
+   flex-wrap:wrap;
+    gap: 11px;
+      z-index: 5;
+    
+}
+#heroicon{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 10px 0;
+     align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: -100px;
+}
+
+.search{
+    width: 90%;
+   padding: 10px 10px;
+}
+.search input{
+      width: 100%;
+         padding: 10px 10px;
+         border-radius: 50px;
+         border: 1px solid rgb(180, 179, 179);
+    background-color: #5e5a5a4e;
+    color: white;
+}
+.icons {
+   display: flex;
+   flex-direction: column;
+    margin: 20px 10px; /* gap instead of flex gap sometimes better */
+}
+
+.herologo{
+    width: 100%;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.705);
+ position: absolute;
+    top: 34.8rem;
+    left: 0;
+    border-bottom-left-radius: 12px;
+     border-bottom-right-radius: 12px;
+     display: flex;
+     justify-content: space-between;
+     padding: 10px 20px;
+}
+
+.rightclick{
+    width: 200px;
+    height: 300px;
+    background-color: rgba(39, 40, 40, 0.937);
+    position: fixed;
+    z-index: 10000;
+    display: none;
+    color: whitesmoke;
+    border-radius: 14px;
+}
+
+.rightclick ul{
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+}
+
+.rightclick ul li{
+    padding: 8px 15px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.rightclick ul li:hover{
+    background-color: #b2ffff;
+}
